@@ -9,7 +9,7 @@
 html,body{height:100%}body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.45 Barlow,"Noto Sans TC",sans-serif;overflow:hidden;color-scheme:light;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 button,select{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
-#stage{position:fixed;inset:0;left:min(430px,44vw)}body.race #stage{left:0}canvas#c{display:block;width:100%;height:100%;touch-action:none}
+#stage{position:fixed;inset:0;left:min(430px,44vw)}body.race #stage{left:0}#still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 62%;pointer-events:none;transition:opacity .5s}#still[hidden]{display:none}#still.off{opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}canvas#c{display:block;width:100%;height:100%;touch-action:none}
 #menu{position:fixed;inset:0 auto 0 0;width:min(430px,44vw);background:var(--sky);padding:26px 28px 22px;overflow-y:auto;display:flex;flex-direction:column;gap:17px}
 #menu header{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
 h1{font:800 46px/.97 var(--h);max-width:7em}h3{font:600 19px/1.2 var(--h);margin-bottom:7px}
@@ -39,7 +39,7 @@ dialog{border:0;border-radius:10px;background:var(--paper);color:var(--ink);max-
  #tl{left:12px;top:8px;gap:14px}#tl strong{font-size:38px}#tl .s strong{font-size:24px}#tl div{font-size:15px}#street{top:112px;font-size:19px}#map{width:108px;height:96px;top:62px;right:8px}#tr{right:8px;top:8px;gap:6px}#tr button{width:42px;height:42px}#cam{display:none!important}body.touch #gauge,body.wheel #gauge{width:104px;left:14px;transform:none;bottom:calc(128px + env(safe-area-inset-bottom))}body.wheel #gauge{bottom:calc(186px + env(safe-area-inset-bottom))}body.touch.tilt #gauge{bottom:calc(20px + env(safe-area-inset-bottom))}.over>div{padding:20px 16px}td,th{padding:8px 3px;font-size:15px}}
 @media(max-height:520px){body.touch #gauge{width:104px;left:14px;transform:none;bottom:108px}body.touch.wheel #gauge{bottom:164px}body.touch.tilt #gauge{bottom:12px}#map{width:110px;height:96px}.pedal{height:78px}#rev{height:44px;bottom:calc(106px + env(safe-area-inset-bottom))}#wheel{width:138px;height:138px}#bg{height:92px}#menu{gap:10px;padding-top:12px}h1{font-size:34px}}
 </style></head><body>
-<div id="stage"><canvas id="c" aria-label="Wismar"></canvas></div>
+<div id="stage"><canvas id="c" aria-label="Wismar"></canvas><img id="still" src="./tex/start.jpg" alt="" onerror="this.hidden=true"></div>
 <main id="menu"><header><h1 data-t="title"></h1><select id="lang" aria-label="Sprache / Language / 語言"></select></header>
 <p id="sub" data-t="sub"></p>
 <button id="start" disabled><i></i><span></span></button>
@@ -59,4 +59,4 @@ dialog{border:0;border-radius:10px;background:var(--paper);color:var(--ink);max-
 <div class="over" id="paused" hidden><div><h2 data-t="pause"></h2><button class="big" id="go" data-t="resume"></button><section><h3 data-t="steer"></h3><div class="seg" id="ctl2"></div><p id="note2" role="status" hidden></p></section><button class="big two" id="re1" data-t="again"></button><button class="big two" id="qu1" data-t="quit"></button></div></div>
 <div class="over" id="result" hidden><div><h2 id="rt"></h2><table><thead><tr><th></th><th></th><th data-t="total"></th><th data-t="bestlap"></th></tr></thead><tbody id="rb"></tbody></table><button class="big" id="re2" data-t="again"></button><button class="big two" id="qu2" data-t="menu"></button></div></div>
 <dialog id="dlg"><h2 data-t="src"></h2><p data-t="credit" style="margin:12px 0"></p><ul id="src"></ul><button class="big two" id="dx" data-t="close" style="margin-top:16px;padding:0 24px"></button></dialog>
-<script type="module" src="./app.js"></script></body></html>
+<script type="module" src="./app.js?v=469df068"></script></body></html>
