@@ -1,1 +1,16 @@
-# cobble-racing
+# Cobble Racing: Wismar Altstadt
+
+Single-player 3D racing game through the old town of Wismar. Three laps against three rivals, in German, Traditional Chinese and English. Plain static files, made with three.js.
+
+**Play locally:** `python3 -m http.server`, then open `http://localhost:8000`.
+**GitHub Pages:** Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`.
+
+## Sources and licences
+
+- Buildings, heights and roofs: © GeoBasis-DE/M-V 2026 (3D building model LoD2, CC BY 4.0), changed
+- Streets, lamps and missing houses: © OpenStreetMap contributors (ODbL), partly through Overture Maps
+- Façade photos: authors and licences in `credits.json`, also shown in the game
+- Fonts: Barlow, Barlow Condensed, Noto Sans TC (SIL Open Font License 1.1, see `fonts/`)
+- three.js (MIT), Basis Universal transcoder (Apache 2.0)
+
+The cars were drawn for this game and their names are invented.
