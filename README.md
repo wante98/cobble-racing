@@ -5,6 +5,8 @@ Single-player 3D racing game through the old town of Wismar. Three laps against 
 **Play locally:** `python3 -m http.server`, then open `http://localhost:8000`.
 **GitHub Pages:** Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`.
 
+**Language links:** German is the default, `?lang=zh` or `/zh/` opens Traditional Chinese, `?lang=en` or `/en/` English.
+
 ## Sources and licences
 
 - Buildings, heights and roofs: © GeoBasis-DE/M-V 2026 (3D building model LoD2, CC BY 4.0), changed
