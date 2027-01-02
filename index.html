@@ -16,7 +16,7 @@ h1{font:800 46px/.97 var(--h);max-width:7em}h3{font:600 19px/1.2 var(--h);margin
 select{flex:none;height:44px;border:2px solid var(--deep);border-radius:6px;background:transparent;padding:0 8px;font-size:16px}
 .seg{display:flex;border:2px solid var(--deep);border-radius:6px;overflow:hidden}.seg button{flex:1;min-height:44px;border:0;border-left:2px solid var(--deep);background:transparent;font-weight:600}.seg button:first-child{border-left:0}.seg [aria-pressed=true]{background:var(--deep);color:#fff}
 #colors{display:flex;gap:8px;flex-wrap:wrap}#colors button{width:44px;height:44px;border-radius:50%;border:3px solid var(--sky);box-shadow:0 0 0 2px #123a4455}#colors [aria-pressed=true]{box-shadow:0 0 0 3px var(--deep)}#cname{align-self:center;margin-left:4px}
-#cars{display:flex;flex-wrap:wrap;gap:8px}#cars button{min-height:44px;padding:0 13px;border:2px solid var(--deep);border-radius:6px;background:transparent;font:600 18px var(--h)}#cars [aria-pressed=true]{background:var(--deep);color:#fff}#about,#danger,#note,#note2{margin-top:7px;font-size:15px}#danger{font-weight:600}td small{display:block;color:var(--red);font-size:14px}
+#cars{display:flex;flex-wrap:wrap;gap:8px}#cars button{min-height:44px;padding:0 13px;border:2px solid var(--deep);border-radius:6px;background:transparent;font:600 18px var(--h)}#cars [aria-pressed=true]{background:var(--deep);color:#fff}#about,#pnote,#danger,#note,#note2{margin-top:7px;font-size:15px}#danger{font-weight:600}td small{display:block;color:var(--red);font-size:14px}
 #rivals li{display:flex;gap:10px;padding:7px 0;border-top:2px solid #123a4426;align-items:baseline}#rivals b{font:600 19px/1.2 var(--h);flex:0 0 8.2em}#rivals span{font-size:15px}
 #rivals i{width:12px;height:12px;border-radius:50%;flex:none}
 #start{min-height:62px;border:0;border-radius:8px;background:var(--red);color:#fff;font:800 29px/1 var(--h);position:relative;overflow:hidden;flex:none}#start span{position:relative}#start i{position:absolute;inset:0;background:var(--deep);transform-origin:right;transition:transform .3s}#start:disabled{cursor:default}
@@ -48,6 +48,7 @@ dialog{border:0;border-radius:10px;background:var(--paper);color:var(--ink);max-
 <section><h3><span data-t="color"></span>: <span id="cname"></span></h3><div id="colors"></div></section>
 <section><h3 data-t="level"></h3><div class="seg" id="level"></div><p id="danger" data-t="danger" hidden></p></section>
 <section><h3 data-t="steer"></h3><div class="seg" id="ctl"></div><p id="note" role="status" hidden></p></section>
+<section><h3 data-t="photo"></h3><div class="seg" id="photo"></div><p id="pnote" data-t="photoNote"></p></section>
 <section><h3 data-t="rivals"></h3><ul id="rivals"></ul></section>
 <p id="how"></p>
 <footer><span><span data-t="best"></span>: <b id="best"></b></span><span><button class="link" id="cr" data-t="src"></button> <a class="link" href="./impressum.html" data-t="imp"></a></span></footer></main>
@@ -59,4 +60,4 @@ dialog{border:0;border-radius:10px;background:var(--paper);color:var(--ink);max-
 <div class="over" id="paused" hidden><div><h2 data-t="pause"></h2><button class="big" id="go" data-t="resume"></button><section><h3 data-t="steer"></h3><div class="seg" id="ctl2"></div><p id="note2" role="status" hidden></p></section><button class="big two" id="re1" data-t="again"></button><button class="big two" id="qu1" data-t="quit"></button></div></div>
 <div class="over" id="result" hidden><div><h2 id="rt"></h2><table><thead><tr><th></th><th></th><th data-t="total"></th><th data-t="bestlap"></th></tr></thead><tbody id="rb"></tbody></table><button class="big" id="re2" data-t="again"></button><button class="big two" id="qu2" data-t="menu"></button></div></div>
 <dialog id="dlg"><h2 data-t="src"></h2><p data-t="credit" style="margin:12px 0"></p><ul id="src"></ul><button class="big two" id="dx" data-t="close" style="margin-top:16px;padding:0 24px"></button></dialog>
-<script type="module" src="./app.js?v=469df068"></script></body></html>
+<script type="module" src="./app.js?v=5c79557d"></script></body></html>
